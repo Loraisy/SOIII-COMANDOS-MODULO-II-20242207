@@ -1,0 +1,51 @@
+COMANDOS USADOS PRACTICA I
+dnf check-update
+dnf upgrade -y
+dnf repolist
+dnf repolist all
+dnf makecache
+dnf search nmap
+dnf search bashtop
+dnf install bashtop -y
+dnf install dnf-plugins-core -y
+dnf copr enable atim/bashtop -y
+dnf install bashtop -y
+bashtop
+dnf install git make -y
+cd /opt
+git clone https://github.com/aristocratos/bashtop.git
+cd bashtop
+make install
+bashtop
+which bashtop
+rm -f /usr/local/sbin/bashtop
+rm -fr /usr/local/share/bashtop
+rm -rf ~/.config/bashtop
+dnf autoremove -y
+bashtop
+
+
+COMANDOS USADOS PRACTICA II
+systemctl status crond
+crontab -e
+0 23 * * * /usr/bin/dnf update -y
+crontab -l
+journalctl -u crond
+crontab -e
+0 3 * * /sbin/reboot
+crontab -l
+systemctl status atd
+ls /tmp
+at now + 1 minute
+rm -rf /tmp/*
+atq
+ls /tmp
+
+
+COMANDOS USADOS PRACTICA III
+mount /dev/sda1 /mnt
+df -h | grep sda1
+cd /mnt
+ls -l
+exit
+mount /dev/sda1 ~/Desktop/Disco20gb
